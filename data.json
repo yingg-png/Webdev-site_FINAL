@@ -1,0 +1,75 @@
+{
+  "internet_history_singapore": [
+  {
+    "year": "1988",
+    "caption": "NUS joining BITNET",
+    "image": "images/NUS_first_email_via_BITNET.png",
+    "image_caption": "The first email sent through BITNET on 13 January 1987 from the City University of New York (CUNYVM) to the National University of Singapore (NUSVM).",
+    "description": "BITNET was a network connecting over 600 computers in academic institutions, mostly in the US, Canada, and Europe. Officially establishing Singapore’s first internet connection and placing Singapore on the international networking map. 'Joining BITNET would put NUS right into the mainstream of academic computing and networking activities in the U.S. and Europe, and would significantly lessen the feeling of isolation from our counterparts in the developed world' - Bernard Tan, National University of Singapore"
+  },
+  {
+    "year": "1994",
+    "caption": "Launch of SingNet",
+    "image": "images/singnet.png",
+    "image_caption": "An email address that contains “singnet” is usually a sign that its owner was among the first to get online in Singapore.",
+    "description": "Singtel launched SingNet, offering public access to the internet, an email service, as well as a collection of Internet news articles known as UseNet News. SingNet offered access to the Internet via SLIP/PPP over dial-up modems connected to a home phone landline."
+  },
+  {
+    "year": "1995-1996",
+    "caption": "Second and Third ISPs",
+    "image": "images/launch_of_cyberway.jpg",
+    "image_caption": "Cyberway was officially launched in March 1996 by Teo Chee Hean, who was then the Minister for the Environment and Second Minister for Defence.",
+    "description": "Sembawang Corp’s Pacific Internet (PacNet) became Singapore’s second ISP in September 1995. Cyberway, a 50-50 joint venture of SPH Multimedia and ST Telecommunications, became Singapore’s third ISP in March 1996."
+  },
+  {
+    "year": "1997",
+    "caption": "M1 enters the competition",
+    "image": "images/M1.png",
+    "image_caption": "Originally known as Mobile One, the company was founded in 1994 and officially launched on 1 April 1997",
+    "description": "M1 created strong competition by offering packages with better value. This helped them grab 10 per cent of the mobile phone market - or 35,000 subscribers. A year after its launch, there were 848,600 mobile phone lines in Singapore, up from 431,000 a year earlier."
+  },
+  {
+    "year": "1998",
+    "caption": "The Singapore One Project, ADSL and cable internet",
+    "image": "images/Singapore_One.jpg",
+    "image_caption": "Back in 1997, Shane Lim and his wife Wendie were among the pioneers testing out the Singapore One network.",
+    "description": "The Singapore One project, formally announced in June 1996 and commercially launched in June 1998, aimed to link all of Singapore via a high-speed data network. By December 1998, Singapore ONE was available nationwide with the completion of the national fibre optics network. Connections were available via SingTel’s ADSL service or Singapore CableVision’s cable modem service, providing speeds more than 100 times faster than dial-up."
+  },
+  {
+    "year": "2000",
+    "caption": "StarHub enters the fray",
+    "image": "images/starhub.png",
+    "image_caption": "StarHub joins, establishing the third telco in Singapore.",
+    "description": "StarHub Internet was formed following StarHub’s acquisition of Cyberway in early 1999. Singapore’s third mobile phone operator became the first telco to offer free incoming calls and per-second billing for mobile phone users."
+  },
+  {
+    "year": "2006",
+    "caption": "Introduction of Wireless@SG",
+    "image": "images/wireless@SG.png",
+    "image_caption": "Wireless@SG – free Wi-Fi connectivity for all",
+    "description": "The Wireless@SG programme was launched in 2006 to meet the growing demand for high-speed wireless connectivity. It provided consumers with free Wi-Fi access, with over 6,500 hotspots across Singapore. The programme was later enhanced with faster speeds and a simpler login process using SIM cards."
+  },
+  {
+    "year": "2007",
+    "caption": "The rise of 3G",
+    "image": "images/first_iphone.jpg",
+    "image_caption": "On January 9, 2007, Apple CEO Steve Jobs unveiled the iPhone during his keynote at Macworld in San Francisco.",
+    "description": "While 3G was available since 2005, it took off partially due to the release of the iPhone in June 2007. With bigger screens and higher usage of applications, 3G services grew fast. Singtel saw its highest subscriber base in the third quarter that year."
+  },
+  {
+    "year": "2012",
+    "caption": "4G coverage",
+    "image": "images/4G_network.jpg",
+    "image_caption": "Singtel’s Consumer Singapore CEO, Yuen Kuan Moon, announced the rollout of 4G smartphone services.",
+    "description": "All three telcos (StarHub, Singtel, M1) achieved 4G coverage and released select 4G phones. This enabled bandwidth-intensive activities like streaming videos, downloading apps, and browsing the Internet at much higher speeds compared to 3G."
+  },
+  {
+    "year": "The Future",
+    "caption": "Smart nation and 5G",
+    "image": "images/The_future.jpg",
+    "image_caption": "PM Lee Hsien Loong announced plans for Singapore to become the world’s first Smart Nation, using technology to benefit its people.",
+    "description": "Prime Minister Lee Hsien Loong unveiled plans for Singapore to become a smart nation, aiming for nationwide 5G coverage by 2025. The government plans to roll out 1,000 sensors across the island to track air quality, water levels, surveillance, and monitor flooding in rivers and drains."
+  }
+
+  ]
+}

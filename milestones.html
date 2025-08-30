@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/e99cbf8fb9.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Timeline and Milestones</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-transparent">
+        <div class="container-fluid position-relative">
+        <!-- Light/Dark mode button -->
+            <button id="modeToggle" class="mode-toggle me-3" aria-label="Toggle light/dark mode">
+            <i class="bi bi-brightness-high fa-2x"></i>
+            </button>
+
+            <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list fa-2x custom-toggler"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link active" href="milestones.html">Timeline</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="theBig3.html">The Big 3</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="timeline intro" style="max-width: 700px; margin: 0 auto; text-align: center; padding-top: 100px; padding-bottom: 100px;">
+        <h1 style="font-weight: bold;">Timeline</h1>
+        <p>
+            This timeline will be highlighting the milestones of Singapore’s internet development through the years. See how technology has evolved in this city-state from the first internet connection in Singapore to modern broadband and mobile networks. 
+        </p>
+    </div>
+    <div id="timeline" class="tl"></div>
+
+    <script>
+        class SimpleTemplateEngine {
+            constructor(template_url) {
+                this.template_url = template_url;
+            }
+
+            loadTemplate() {
+                return fetch(this.template_url)
+                    .then(response => response.text())
+                    .then(text => {
+                        this.template = text;
+                    });
+            }
+
+            renderTemplate(tag_id, dataArray) {
+                const container = document.getElementById(tag_id);
+                container.innerHTML = ""; // clear existing content
+
+                dataArray.forEach(data => {
+                    let output = this.template;
+
+                    // replace simple fields
+                    output = output.replace(/{{(\w+)}}/g, (match, key) => {
+                        return data[key] || "";
+                    });
+
+                    // conditional image block (basic)
+                    if (!data.image) {
+                        output = output.replace(/{{#if image}}[\s\S]*?{{\/if}}/g, "");
+                    } else {
+                        output = output.replace(/{{#if image}}|{{\/if}}/g, "");
+                    }
+
+                    container.innerHTML += output;
+                });
+            }
+        }
+
+        const tEngine = new SimpleTemplateEngine("template.html");
+
+        fetch("data.json")
+            .then(resp => resp.json())
+            .then(jsonData => {
+                tEngine.loadTemplate().then(() => {
+                    tEngine.renderTemplate('timeline', jsonData.internet_history_singapore);
+                });
+            })
+            .catch(err => console.error(err));
+    </script>
+    
+    <button id="backToTop" class="back-to-top-btn"><i class="bi bi-arrow-up-circle fa-2x"></i> Back to Top</button>
+    
+    <footer class="site-footer">
+    <div class="footer-wrap">
+        <div class="footer-col">
+        <ul class="plain">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="milestones.html">Timeline</a></li>
+            <li><a href="theBig3.html">The Big 3</a></li>
+        </ul>
+        </div>
+        <div class="footer-col">
+        <h6>References:</h6>
+        <ul class="refs">
+            <li><a href="https://phyweb.physics.nus.edu.sg/~phytanb/bitnet4.htm">https://phyweb.physics.nus.edu.sg/~phytanb/bitnet4.htm</a></li>
+            <li><a href="https://www.singtel.com/content/dam/singtel/internet/fbb/2016-SingNet-eVolve-Terms-and-Conditions.pdf">https://www.singtel.com/content/dam/singtel/internet/fbb/2016-SingNet-eVolve-Terms-and-Conditions.pdf</a></li>
+            <li><a href="https://graphics.straitstimes.com/STI/STIMEDIA/Interactives/2015/10/35-years-of-ict/supercharging-singapore/the-1990s.html">https://graphics.straitstimes.com/STI/STIMEDIA/Interactives/2015/10/35-years-of-ict/supercharging-singapore/the-1990s.html</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/M1_(Singaporean_company)">https://en.wikipedia.org/wiki/M1_(Singaporean_company)</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/StarHub">https://en.wikipedia.org/wiki/StarHub</a></li>
+            <li><a href="https://www.imda.gov.sg/-/media/imda/files/community/consumer-education/wirelesssg/ssa_config_guide_windows_xp.pdf">https://www.imda.gov.sg/-/media/imda/files/community/consumer-education/wirelesssg/ssa_config_guide_windows_xp.pdf</a></li>
+            <li><a href="https://edition.cnn.com/2023/09/11/tech/iphone-timeline">https://edition.cnn.com/2023/09/11/tech/iphone-timeline</a></li>
+            <li><a href="https://tech4tea.com/blog/2012/06/04/singtel-launches-4g-service-for-smartphones/">https://tech4tea.com/blog/2012/06/04/singtel-launches-4g-service-for-smartphones/</a></li>
+            <li><a href="https://www.tech.gov.sg/technews/history-of-the-internet">https://www.tech.gov.sg/technews/history-of-the-internet</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Internet_in_Singapore">https://en.wikipedia.org/wiki/Internet_in_Singapore</a></li>
+        </ul>
+        </div>
+    </div>
+    <img src="images/wobble_gloop.png" alt="gloop in the footer" class="mascot-floating">
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

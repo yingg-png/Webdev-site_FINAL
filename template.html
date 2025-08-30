@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<article class="tl-item">
+  <div class="tl-col">
+    <div class="tl-content">
+      <span class="tl-dot"></span>
+      <header class="tl-header">
+        <h3 class="tl-year">{{year}}</h3>
+        <p class="tl-caption">{{caption}}</p>
+      </header>
+
+      {{#if image}}
+      <figure class="tl-media">
+        <img src="{{image}}" alt="{{caption}}">
+        <figcaption class="tl-imgcap">{{image_caption}}</figcaption>
+      </figure>
+      {{/if}}
+
+      <p class="tl-text">{{description}}</p>
+    </div>
+  </div>
+</article>
+</html>
